@@ -1,2 +1,39 @@
-# windows_server
-Home lab project: Windows Server 2025, Active Directory, DNS, DHCP and VirtualBox.
+Windows Server Home Lab
+
+О проекте
+
+Учебный проект по развёртыванию и настройке доменной инфраструктуры на базе Windows Server в виртуальной среде VirtualBox.
+
+Используемые технологии
+
+Oracle VirtualBox
+
+Windows Server 2025
+
+Active Directory Domain Services (AD DS)
+
+DNS
+
+DHCP
+
+Windows 10/11
+
+Ubuntu Linux
+
+Цели проекта
+
+Изучение принципов работы доменной инфраструктуры.
+
+Практика администрирования Windows Server.
+
+Настройка централизованного управления пользователями и компьютерами.
+
+Изучение сетевых служб DNS и DHCP.
+
+Выполненные работы
+
+Будет дополнено по мере выполнения и документирования лабораторных работ.
+
+Скриншоты
+
+Будут добавлены позже.
