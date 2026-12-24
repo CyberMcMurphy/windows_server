@@ -16,9 +16,9 @@ DNS
 
 DHCP
 
-Windows 10/11
+Windows 7/10/11
 
-Ubuntu Linux
+Linux Ubuntu 26.04
 
 Цели проекта
 
