@@ -11,6 +11,9 @@ Windows Server Home Lab
 
 Oracle VirtualBox
 
+<img width="790" height="442" alt="изображение" src="https://github.com/user-attachments/assets/960672ea-5d68-49d2-bdc2-5e5a98a4386d" />
+
+
 Windows Server 2025
 
 Active Directory Domain Services (AD DS)
