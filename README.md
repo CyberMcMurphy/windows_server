@@ -4,6 +4,9 @@ Windows Server Home Lab
 
 Учебный проект по развёртыванию и настройке доменной инфраструктуры на базе Windows Server в виртуальной среде VirtualBox.
 
+<img width="771" height="418" alt="изображение" src="https://github.com/user-attachments/assets/153dfe2e-e1d0-44c1-ad0a-6f08f3f6d2ed" />
+
+
 Используемые технологии
 
 Oracle VirtualBox
