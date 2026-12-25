@@ -16,7 +16,13 @@ Oracle VirtualBox
 
 Windows Server 2025
 
+<img width="1189" height="957" alt="изображение" src="https://github.com/user-attachments/assets/15e7eb71-b4fd-48e6-b794-2be2f59a9af6" />
+
+
 Active Directory Domain Services (AD DS)
+
+<img width="779" height="521" alt="изображение" src="https://github.com/user-attachments/assets/e92b1158-97b2-458b-8da7-bff7c46d083a" />
+
 
 DNS
 
